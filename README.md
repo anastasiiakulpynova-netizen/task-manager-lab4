@@ -1,9 +1,5 @@
 # Task Manager
 
-A task management application built with React and Vite.
-
-# Task Manager
-
 A task management web application built with React and Vite.
 
 ## Technologies Used
