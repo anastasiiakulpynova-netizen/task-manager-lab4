@@ -1,11 +1,139 @@
+
 .container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 20px;
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 32px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgb(0 0 0 / 8%);
+}
+
+.header {
+  margin-bottom: 28px;
+  text-align: center;
 }
 
 .title {
-  font-size: 32px;
-  font-weight: bold;
+  margin-bottom: 8px;
   color: #333;
+  font-size: 32px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 16px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.addButton {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.addButton:hover {
+  background-color: #1d4ed8;
+}
+
+.taskCount {
+  margin-bottom: 16px;
+  color: #555;
+  font-weight: bold;
+}
+
+.emptyMessage {
+  padding: 24px;
+  color: #888;
+  text-align: center;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.taskLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.taskText {
+  overflow-wrap: anywhere;
+  color: #333;
+}
+
+.completed {
+  color: #999;
+  text-decoration: line-through;
+}
+
+.deleteButton {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  cursor: pointer;
+}
+
+.deleteButton:hover {
+  background-color: #fecaca;
+}
+
+.srOnly {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (width <= 600px) {
+  .container {
+    margin: 20px 12px;
+    padding: 20px;
+  }
+
+  .form {
+    flex-direction: column;
+  }
+
+  .addButton {
+    width: 100%;
+  }
 }
